@@ -13,7 +13,6 @@ play forever without repeating.
 Requires Python 3.10+ (standard library only — nothing to install).
 
 ```bash
-cd /workspace
 python3 server.py
 ```
 
